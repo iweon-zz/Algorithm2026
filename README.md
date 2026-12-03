@@ -55,3 +55,16 @@ HeapSorting
 
 ![calculator](homework/calculator..png)
 
+[Pebble Placement](homework/1.pde)
+
+[BreadthFirstTree](homework/2.pde)
+
+![BreadthFirstTree](homework/2.png)
+
+[DeadthFirstTree](homework/3.pde)
+
+![DeadthFirstTree](homework/3.png)
+
+[Minimum](homework/4.pde)
+
+![Minimum](homework/4.png)
